@@ -112,7 +112,7 @@ Este projeto foi desenvolvido com dedicação por Brian Muniz.
 ### Conecte-se com o desenvolvedor
 
 - [GitHub](https://github.com/BrianMunizSilveira)
-- [LinkedIn](www.linkedin.com/in/brian-muniz-silveira)
+- [LinkedIn](https://www.linkedin.com/in/brian-muniz-silveira/)
 - [Portfolio](https://repositorio-sigma-six.vercel.app/)
 
 Se você tiver alguma sugestão ou quiser contribuir com o projeto, não hesite em entrar em contato!
